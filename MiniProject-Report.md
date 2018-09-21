@@ -55,7 +55,15 @@ Project Components: Python Flask -- SQLAlchemy -- AWS Lambda -- Plotly -- WebPag
 
 Project programming language: Python
 
-Our team decided to approach this project by designing a web application that fulfills the requirements of user authentication, scalable cloud service, backend database design as well as data plotting. After the first meeting, Jon agreed to take responsibility of front end design as well as SQLAlchemy implementation in Flask framework. Boris also agrees on helping out with SQLAlchemy design and mostly focus on implementation of AWS Lambda and Plotly. We developed our web using MVC model, which we tried to test the functionality of the database in the first sprint(Input, Output functionality). In the first sprint, Jon designed the backend database and integrated it with the front end web page design to fulfill the requirements of user authentication. After designing and testing the database, Boris began the second sprint to register for AWS credentials and learned how to scale the project using amazon web cloud service. Later, Boris registered for plotly credentials to plot the sensor data with respect to time. In the end, Jon integrated all the component together and configure. 
+Our team decided to approach this project by designing a web application that fulfills the requirements of user authentication, scalable cloud service, backend database design as well as data plotting. After the first meeting, Jon agreed to take responsibility of front end design as well as SQLAlchemy implementation in Flask framework. Boris also agrees on helping out with SQLAlchemy design and mostly focus on implementation of AWS Lambda and Plotly. We developed our web using MVC model, which we tried to test the functionality of the database in the first sprint(Input, Output functionality). In the first sprint, Jon designed the backend database and integrated it with the front end web page design to fulfill the requirements of user authentication. After designing and testing the database, Boris began the second sprint to register for AWS credentials and learned how to scale the project using amazon web cloud service. Later, Boris registered for plotly credentials to plot the sensor data with respect to time. In the end, Jon integrated all the component together and configure. Last but no least, Jon and Boris conduct testing of the project program to check the functionalities of the web application.
+
+
+
+### Project Individual Contribution
+
+Jon: Front-end Design, Database Design and Implementation, Integration of project component
+
+Boris: AWS Cloud services, Plotly plotting service
 
 
 
